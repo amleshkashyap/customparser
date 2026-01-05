@@ -7,6 +7,6 @@ import java.lang.annotation.Target;
 
 @Retention(RetentionPolicy.RUNTIME)
 @Target({ElementType.FIELD})
-public @interface InnerElement {
-    String value();
+public @interface NestedElement {
+    String value() default "Nested Element";
 }
